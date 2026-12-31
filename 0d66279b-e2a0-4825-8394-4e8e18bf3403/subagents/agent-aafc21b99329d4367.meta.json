@@ -1,0 +1,1 @@
+{"agentType":"general-purpose","isBuiltIn":true,"launchedOnNamedModel":true,"description":"Test pipefail in subagent shell","toolUseId":"toolu_01H8v61dc2iG1u4Wzyf8UnDt","spawnDepth":1,"requestShape":"background","requestNonInteractive":true,"model":"haiku","pickedEffortModel":"claude-fable-5-2","finished":true}
