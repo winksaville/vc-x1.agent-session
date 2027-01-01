@@ -1,0 +1,1 @@
+{"agentType":"general-purpose","isBuiltIn":true,"launchedOnNamedModel":true,"description":"Subagent pipe check","toolUseId":"toolu_01MsUsrxpDjHsoBHPUVRyXkT","spawnDepth":1,"requestShape":"background","requestNonInteractive":true,"model":"haiku","pickedEffortModel":"claude-fable-5-2","finished":true}
